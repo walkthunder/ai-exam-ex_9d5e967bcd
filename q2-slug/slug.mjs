@@ -1,2 +1,7 @@
-// TODO: 实现 slugify，要求见同目录 README.md
-export function slugify(title) {}
+export function slugify(title) {
+  return title
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
